@@ -1,0 +1,79 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 4 0 R 6 0 R ] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 1267 >>
+stream
+BT
+/F1 11 Tf
+54 745 Td
+15 TL
+(Low-Bit Post-Training Quantization of Compact Transformers for Edge Inference) Tj
+T* (Authors: D. Patel, H. Takahashi, E. Mensah \(2025\)) Tj
+T* (Journal: ACM Embedded & Edge AI Systems | DOI: 10.5555/eeas.2025.3091) Tj
+T* () Tj
+T* (Abstract) Tj
+T* (Deploying encoder-only and lightweight decoder transformers on mobile and ARM Cortex-class edge) Tj
+T* (devices is constrained by SRAM bandwidth and thermal envelopes. We benchmark AWQ-style activation-aware) Tj
+T* (INT4 weight quantization paired with INT8 KV-cache compression on compact language encoders.) Tj
+T* (Our hybrid Mixed-Precision Outlier Retention scheme preserves top 1.5 percent salient weight channels) Tj
+T* (in FP16, achieving 3.1x throughput speedup and 71 percent memory footprint reduction with less) Tj
+T* (than 0.8 percent accuracy drop on domain classification and semantic similarity benchmarks.) Tj
+T* () Tj
+T* (1. Motivation & Hardware Bottlenecks) Tj
+T* (Unlike compute-bound cloud GPUs, embedded SoCs spend over 68 percent of transformer inference) Tj
+T* (energy fetching weight matrices from off-chip LPDDR memory. Reducing effective bit-width directly) Tj
+T* (alleviates DRAM stalls without requiring expensive quantization-aware retraining cycles.) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 957 >>
+stream
+BT
+/F1 11 Tf
+54 745 Td
+15 TL
+(2. Calibration Methodology) Tj
+T* (Using only 256 unlabeled calibration sequences \(512 tokens each\), channel scaling factors equalize) Tj
+T* (activation dynamic range prior to asymmetric group-wise INT4 rounding \(group size = 64\).) Tj
+T* (Latency measurements on Raspberry Pi 5 \(8GB\) and Jetson Orin Nano confirm deterministic sub-35ms) Tj
+T* (embedding generation for 256-token academic abstracts, enabling fully offline semantic retrieval.) Tj
+T* () Tj
+T* (3. Comparative Findings & Limitations) Tj
+T* (While INT4 excels for feed-forward linear projections, naive 4-bit quantization of LayerNorm) Tj
+T* (epsilon paths and query-key attention logits caused perplexity spikes above 14 percent. Retaining) Tj
+T* (attention softmax accumulations in FP16 resolves instability. Future work integrates speculative) Tj
+T* (edge-cloud offloading for complex multi-document synthesis tasks exceeding local context budgets.) Tj
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000129 00000 n 
+0000000199 00000 n 
+0000000325 00000 n 
+0000001644 00000 n 
+0000001770 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2778
+%%EOF

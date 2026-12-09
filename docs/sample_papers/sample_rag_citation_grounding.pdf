@@ -1,0 +1,87 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 4 0 R 6 0 R ] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 1595 >>
+stream
+BT
+/F1 11 Tf
+54 745 Td
+15 TL
+(Source-Grounded Retrieval-Augmented Generation for Academic Literature Synthesis) Tj
+T* (Authors: A. Sharma, R. Nair, K. Deshmukh \(2025\)) Tj
+T* (Journal: Journal of Applied Academic Computing | DOI: 10.5555/jaac.2025.1042) Tj
+T* () Tj
+T* (Abstract) Tj
+T* (Large language models frequently fabricate bibliographic citations when answering specialized) Tj
+T* (scholarly queries from parametric memory alone. We present a source-grounded Retrieval-Augmented) Tj
+T* (Generation \(RAG\) pipeline tailored for multi-document academic workspaces. Our architecture pairs) Tj
+T* (overlapping word-boundary chunking \(900 characters, 150-character overlap\) with normalized) Tj
+T* (384-dimensional Sentence-Transformer embeddings \(all-MiniLM-L6-v2\) stored in persistent ChromaDB.) Tj
+T* (Every retrieved passage carries paper identifiers, title metadata, and explicit page numbers so) Tj
+T* (downstream synthesis enforces [Title, p. X] inline attribution and suppresses unsupported claims.) Tj
+T* () Tj
+T* (1. Introduction & Problem Statement) Tj
+T* (Undergraduate and graduate researchers reviewing dozens of PDF manuscripts spend substantial time) Tj
+T* (cross-checking claims against exact page locations. Traditional keyword search fails on synonyms,) Tj
+T* (whereas unconstrained generative chat risks hallucinated methodology metrics or invented references.) Tj
+T* (By applying a strict cosine similarity threshold \(tau = 0.25\) before prompt assembly, our system) Tj
+T* (explicitly distinguishes grounded document evidence from general background guidance.) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 1293 >>
+stream
+BT
+/F1 11 Tf
+54 745 Td
+15 TL
+(2. Methodology & Chunking Evaluation) Tj
+T* (Documents are processed through a multi-stage extraction pipeline using pypdf page streams.) Tj
+T* (Scanned or image-only PDFs averaging under 40 non-whitespace characters trigger early warnings) Tj
+T* (to prevent empty vector indexing. Valid documents undergo SHA-256 content hashing for deduplicated) Tj
+T* (re-indexing inside SQLite3 synchronized with ChromaDB cosine vector collections.) Tj
+T* () Tj
+T* (Experimental Setup & Quantitative Findings) Tj
+T* (Across 120 Computer Science peer-reviewed PDFs, overlapping word-boundary chunks of 900 chars) Tj
+T* (improved Top-5 recall@page by 18.4 percent compared to fixed 500-character naive splits, while) Tj
+T* (maintaining mean query latency at 142 milliseconds on CPU inference. Grounded prompt constraints) Tj
+T* (reduced unsupported numerical claims from 23.1 percent \(zero-shot LLM\) down to 2.4 percent.) Tj
+T* () Tj
+T* (3. Limitations & Future Work) Tj
+T* (Current extraction targets digital selectable-text PDFs and excludes optical character recognition) Tj
+T* (\(OCR\) for legacy scanned proceedings. Future work incorporates cross-encoder reranking and) Tj
+T* (automated table structure parsing alongside hybrid BM25 lexical + dense vector fusion.) Tj
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000129 00000 n 
+0000000199 00000 n 
+0000000325 00000 n 
+0000001972 00000 n 
+0000002098 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+3443
+%%EOF

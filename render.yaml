@@ -1,0 +1,44 @@
+services:
+  - type: web
+    name: research-nexus-backend
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install --upgrade pip && pip install -r requirements.txt
+    startCommand: uvicorn asgi:app --host 0.0.0.0 --port $PORT --workers 1
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.14
+      - key: APP_ENV
+        value: production
+      - key: APP_SECRET_KEY
+        generateValue: true
+      - key: LOG_DIR
+        value: stdout
+      - key: ALLOW_VITE_DEV_ORIGINS
+        value: "0"
+      - key: CORS_ORIGINS
+        sync: false
+      - key: CORS_ORIGIN_REGEX
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GROQ_MODEL
+        value: openai/gpt-oss-120b
+      - key: GROQ_ALLOWED_MODELS
+        value: openai/gpt-oss-120b,llama-3.3-70b-versatile,llama-3.1-8b-instant
+      - key: GROQ_TIMEOUT_SECONDS
+        value: "45"
+      - key: EMBEDDING_PROVIDER
+        value: jina
+      - key: JINA_API_KEY
+        sync: false
+      - key: JINA_EMBEDDING_MODEL
+        value: jina-embeddings-v3
+      - key: JINA_EMBEDDING_DIMENSIONS
+        value: "512"
+      - key: JINA_TIMEOUT_SECONDS
+        value: "30"
+      - key: CHROMA_COLLECTION_NAME
+        value: research_nexus_papers

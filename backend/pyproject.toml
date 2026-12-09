@@ -1,0 +1,12 @@
+[tool.ruff]
+target-version = "py312"
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B"]
+# FastAPI Depends(...) and File/Form/Query(...) in function defaults trigger B008
+ignore = ["B008", "E501"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

@@ -105,3 +105,4 @@ A Render Blueprint is included at [render.yaml](render.yaml), Python is pinned i
 ### Frontend on Vercel (`Root Directory = frontend`)
 - **Framework Preset:** `Vite` | **Build Command:** `npm run build` | **Output Directory:** `dist`
 - **Env Var:** `VITE_API_BASE_URL=https://<your-render-service>.onrender.com`
+LIVE LINK:https://research-nexus-six.vercel.app/
